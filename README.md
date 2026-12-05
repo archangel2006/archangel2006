@@ -164,23 +164,23 @@ More builds are on my [repositories page](https://github.com/archangel2006?tab=r
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archangel2006&theme=tokyonight" alt="Profile details"/>
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archangel2006&theme=tokyonight" alt="Profile details and contribution graph"/>
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=archangel2006&theme=tokyonight" alt="GitHub stats"/>
 </p>
 
-<p align="center">
-  <img width="90%" src="https://github-contributor-stats.vercel.app/api?username=archangel2006&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" alt="Contribution quality"/>
-</p>
+<!-- TODO: enable after self-hosting (contribution quality and trophies)
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=archangel2006&theme=tokyo-night&hide_border=true" alt="Contribution graph"/>
+  <img src="https://github-contributor-stats.vercel.app/api?username=archangel2006&limit=5&theme=catppuccin_latte&combine_all_yearly_contributions=true" alt="Contribution quality"/>
 </p>
 
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=archangel2006&theme=tokyonight&no-frame=true&row=1" alt="GitHub trophies"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=archangel2006&theme=catppuccin_latte&no-frame=true&no-bg=false&margin-w=5&row=1" alt="GitHub trophies"/>
 </p>
+
+-->
 
 ---
 
