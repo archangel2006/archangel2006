@@ -14,7 +14,7 @@
 
 ---
 
-## 💫 About Me
+## 💫 About Me <img align="right" src="https://raw.githubusercontent.com/archangel2006/archangel2006/main/assets/space%20boy%20developer.gif" width="200" />
 
 - 🔭 Building agentic AI systems and full-stack applications
 - 🔬 Research interests in Machine Learning, Deep Learning, and Quantum Computing
