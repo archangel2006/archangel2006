@@ -16,7 +16,6 @@
 
 ## 💫 About Me
 
-
 - 🔭 Building agentic AI systems and full-stack applications
 - 🔬 Research interests in Machine Learning, Deep Learning, and Quantum Computing
 - 💻 Developing end-to-end software solutions
@@ -30,36 +29,36 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/archangel2006/ambucast-dispatch">AmbuCast</a></h4>
-      <p>Forecasts emergency hotspots 3 hours ahead and recommends where to stage ambulances, using weather, air quality and historical data.</p>
+      <p>Predicts where emergencies will happen 3 hours ahead and tells dispatchers where to stage ambulances. Combines weather, air quality and historical logs in an XGBoost model, shown on a live map.</p>
       <sub><code>React</code> <code>TypeScript</code> <code>Express</code> <code>FastAPI</code> <code>XGBoost</code> <code>PostgreSQL</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/archangel2006/MSIS">MSIS</a></h4>
-      <p>Explainable market intelligence that detects market regimes and shows how risk and model behaviour shift across calm, stressed and crisis periods.</p>
+      <p>Detects market regimes (calm, stressed, crisis) and explains how risk and model behaviour change between them. Built on interpretable ML so each regime call can be traced and explained.</p>
       <sub><code>Python</code> <code>scikit-learn</code> <code>XGBoost</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/archangel2006/Finora">Finora</a></h4>
-      <p>Investment research copilot that grounds every answer in retrieved filings and tool-computed market data, with memo generation and manager approval.</p>
+      <p>Ask an investment question and get a grounded answer: numbers come from tools, evidence from retrieved filings. Produces research memos with analyst and manager roles and an approval step.</p>
       <sub><code>Next.js</code> <code>FastAPI</code> <code>FAISS</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://learnscape-sage.vercel.app/">Learnscape</a></h4>
-      <p>Point a camera at any object to see the physics, chemistry or maths behind it, with live overlays and voice Q&amp;A.</p>
+      <p>Point your camera at any object and see the science behind it. Spots the physics, chemistry or maths in view and overlays forces, equations and reactions live, with voice Q&amp;A.</p>
       <sub><code>Next.js</code> <code>Gemini</code> <code>Computer vision</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/archangel2006/paytm-saathi-team-luna">Paytm Saathi</a></h4>
-      <p>Agent that moves merchants from lead to device activation, with guardrails, human approval and audit logging.</p>
+      <p>An AI teammate that takes merchants from lead to device activation. Plans next actions, handles outreach and support, and keeps humans in control with approvals and a full audit log.</p>
       <sub><code>Python</code> <code>Agent loop</code> <code>BM25</code> <code>SQLite</code></sub>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/archangel2006/triage">Triage</a></h4>
-      <p>Shared workspace to report bugs, set severity, assign owners and track each fix through to completion.</p>
+      <p>Report a bug, set severity, assign an owner and follow it to resolution in one workspace. Keeps reproduction details, comments and history together, with a dashboard for workload trends.</p>
       <sub><code>React</code> <code>TypeScript</code> <code>MCP</code></sub>
     </td>
   </tr>
@@ -69,11 +68,24 @@ More builds are on my [repositories page](https://github.com/archangel2006?tab=r
 
 ## 📄 Research Papers
 
-| Paper | About |
-|---|---|
-| Quantinel: A Hybrid Quantum-Classical Framework for Network Intrusion Detection | Two-stage intrusion detection that filters traffic with a Random Forest, then characterizes attacks with an 8-qubit fidelity quantum kernel QSVC. Beats classical baselines on unseen zero-day attacks in NSL-KDD (+5.61 pp Macro-F1 over RF) and reaches 0.7536 open-world AUROC |
-| Liver Ultrasound Classification with Transfer Learning | Benchmarks ResNet50 and EfficientNet-B0 on 735 liver ultrasound images (Normal, Benign, Malignant) with class-imbalance handling, crop ablations and Grad-CAM. Reaches 82.76% Malignant recall |
-| Life Expectancy Prediction using Machine Learning | Compares six regression models on the WHO life expectancy dataset (about 2,938 records, 22 features). Optimized XGBoost reaches R2 = 0.971 |
+<table>
+  <tr>
+    <th width="45%">Paper</th>
+    <th width="55%">About</th>
+  </tr>
+  <tr>
+    <td valign="top">Hybrid Quantum-Classical ML Framework for Network Intrusion Detection and Attack Characterization</td>
+    <td valign="top">A two-stage pipeline that filters network traffic with a Random Forest, then characterizes DoS, Probe, R2L and U2R attacks with an 8-qubit quantum-kernel classifier, tested on unseen attacks across NSL-KDD, UNSW-NB15 and CIC-IDS2017.</td>
+  </tr>
+  <tr>
+    <td valign="top">AI-Assisted Liver Disease Classification from Ultrasound Images Using Deep Learning and Explainable AI</td>
+    <td valign="top">Classifies liver ultrasound images as normal, benign or malignant by benchmarking pretrained ResNet50 and EfficientNet-B0, with Grad-CAM and liver-crop ablations to show what the models focus on.</td>
+  </tr>
+  <tr>
+    <td valign="top">Predicting Life Expectancy Using Machine Learning: A Comparative Study between Developed and Developing Countries<br><sub>CONFLUENCE 2026, Springer Lecture Notes in Electrical Engineering</sub></td>
+    <td valign="top">A comparative study of life expectancy between developed and developing countries using WHO health data, benchmarking regression models including Random Forest and XGBoost.</td>
+  </tr>
+</table>
 
 ## 🏆 Achievements
 
@@ -149,10 +161,7 @@ More builds are on my [repositories page](https://github.com/archangel2006?tab=r
 
 ---
 
-
 ## 📊 GitHub Stats
-
-Uncomment this whole block to bring the stats back.
 
 <p align="center">
   <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=archangel2006&theme=tokyonight" alt="Profile details"/>
@@ -173,6 +182,7 @@ Uncomment this whole block to bring the stats back.
   <img src="https://github-profile-trophy.vercel.app/?username=archangel2006&theme=tokyonight&no-frame=true&row=1" alt="GitHub trophies"/>
 </p>
 
+---
 
 ## 🌐 Contact Me:
 
